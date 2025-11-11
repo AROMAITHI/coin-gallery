@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Coin Gallery — Obverse & Reverse (2 per row)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root{
+      --page-max: 1100px;
+      --gap: 16px;
+      --radius: 10px;
+      --shadow: 0 6px 18px rgba(0,0,0,.08);
+      --border: 1px solid #e8e8e8;
+      --muted:#666;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:#111; background:#fff;
+    }
+    header{
+      max-width:var(--page-max); margin:32px auto 8px; padding:0 20px;
+    }
+    header h1{ margin:0 0 6px; font-size:28px; letter-spacing:.2px;}
+    header p { margin:0; color:var(--muted)}
+    .note{
+      max-width:var(--page-max); margin:12px auto 0; padding:10px 20px; color:#333; background:#fffbe6; border:1px solid #f2e8a3; border-left:4px solid #f0d000;
+    }
+    .gallery{
+      max-width:var(--page-max); margin:18px auto 40px; padding:0 20px;
+      display:grid; gap:24px;
+    }
+    .coin{
+      border:var(--border); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow);
+      background:#fff;
+    }
+    .coin h2{
+      margin:0 0 6px; font-size:20px;
+    }
+    .coin .desc{ margin:0 0 14px; color:var(--muted) }
+
+    .images{
+      display:grid; grid-template-columns:repeat(2, 1fr); gap:var(--gap); margin-bottom:14px;
+    }
+    figure{
+      margin:0; border-radius:var(--radius); overflow:hidden; border:var(--border); background:#fafafa;
+    }
+    .img-wrap{
+      aspect-ratio: 1 / 1;
+      display:block; overflow:hidden;
+    }
+    .img-wrap img{
+      width:100%; height:100%; object-fit:cover; display:block;
+      transition:transform .25s ease;
+      background:#eee;
+    }
+    figure:hover img{ transform:scale(1.02) }
+    figcaption{
+      font-size:13px; color:#444; padding:8px 10px; border-top:var(--border);
+      display:flex; justify-content:space-between; gap:8px;
+    }
+    figcaption b{ font-weight:600 }
+    .meta{
+      display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:10px; border-top:var(--border); padding-top:12px;
+    }
+    .meta dl{ margin:0; }
+    .meta dt{ font-size:12px; color:var(--muted); }
+    .meta dd{ margin:2px 0 0; font-weight:600; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Coin Gallery</h1>
+    <p>Each coin shows Obverse &amp; Reverse (2 pictures per row). Duplicate a coin block to add more.</p>
+  </header>
+  <div class="note">
+    Tip: On iPhone, open this file in <b>Safari</b> (Share ▸ Open in Safari). The Files app preview blocks loading external images.
+  </div>
+
+  <main class="gallery">
+
+    <article class="coin">
+      <h2>Coin 1 — Example Silver Coin</h2>
+      <p class="desc">Proof-like finish; Liberty design.</p>
+
+      <section class="images">
+        <figure>
+          <a class="img-wrap" href="https://ccg-imaging-ngc-coins-production.s3.amazonaws.com/f632db9741e414129116e3bdeccbeec822ff92d1/NGC2848034-005_OBV.JPG" target="_blank" rel="noopener">
+            <img referrerpolicy="no-referrer" src="https://ccg-imaging-ngc-coins-production.s3.amazonaws.com/f632db9741e414129116e3bdeccbeec822ff92d1/NGC2848034-005_OBV.JPG" alt="Coin 1 — Obverse" />
+          </a>
+          <figcaption><b>Obverse</b><span>Front view</span></figcaption>
+        </figure>
+
+        <figure>
+          <a class="img-wrap" href="https://ccg-imaging-ngc-coins-production.s3.amazonaws.com/f632db9741e414129116e3bdeccbeec822ff92d1/NGC2848034-005_REV.JPG" target="_blank" rel="noopener">
+            <img referrerpolicy="no-referrer" src="https://ccg-imaging-ngc-coins-production.s3.amazonaws.com/f632db9741e414129116e3bdeccbeec822ff92d1/NGC2848034-005_REV.JPG" alt="Coin 1 — Reverse" />
+          </a>
+          <figcaption><b>Reverse</b><span>Back view</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="meta">
+        <dl><dt>Weight</dt><dd>31.1 g</dd></dl>
+        <dl><dt>Face Value</dt><dd>1 Unit</dd></dl>
+        <dl><dt>Diameter</dt><dd>40 mm</dd></dl>
+        <dl><dt>Minted Qty</dt><dd>50,000</dd></dl>
+        <dl><dt>Year</dt><dd>2020</dd></dl>
+      </section>
+    </article>
+
+    <article class="coin">
+      <h2>Coin 2 — Example Gold Coin</h2>
+      <p class="desc">Brilliant uncirculated; geometric rays symbolizing prosperity.</p>
+
+      <section class="images">
+        <figure>
+          <a class="img-wrap" href="https://ccg-imaging-ngc-coins-production.s3.amazonaws.com/b769cf91c7317ddb1bb59472cb7f3991e4f4ef03/NGC2846095-006_OBV.JPG" target="_blank" rel="noopener">
+            <img referrerpolicy="no-referrer" src="https://ccg-imaging-ngc-coins-production.s3.amazonaws.com/b769cf91c7317ddb1bb59472cb7f3991e4f4ef03/NGC2846095-006_OBV.JPG" alt="Coin 2 — Obverse" />
+          </a>
+          <figcaption><b>Obverse</b><span>Front view</span></figcaption>
+        </figure>
+
+        <figure>
+          <a class="img-wrap" href="https://ccg-imaging-ngc-coins-production.s3.amazonaws.com/b769cf91c7317ddb1bb59472cb7f3991e4f4ef03/NGC2846095-006_REV.JPG" target="_blank" rel="noopener">
+            <img referrerpolicy="no-referrer" src="https://ccg-imaging-ngc-coins-production.s3.amazonaws.com/b769cf91c7317ddb1bb59472cb7f3991e4f4ef03/NGC2846095-006_REV.JPG" alt="Coin 2 — Reverse" />
+          </a>
+          <figcaption><b>Reverse</b><span>Back view</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="meta">
+        <dl><dt>Weight</dt><dd>7.78 g</dd></dl>
+        <dl><dt>Face Value</dt><dd>25 Units</dd></dl>
+        <dl><dt>Diameter</dt><dd>22 mm</dd></dl>
+        <dl><dt>Minted Qty</dt><dd>10,000</dd></dl>
+        <dl><dt>Year</dt><dd>2018</dd></dl>
+      </section>
+    </article>
+
+    <article class="coin">
+      <h2>Coin 3 — Example Commemorative</h2>
+      <p class="desc">Frosted devices with mirror fields; marks heritage restoration.</p>
+
+      <section class="images">
+        <figure>
+          <a class="img-wrap" href="https://ccg-imaging-ngc-coins-production.s3.amazonaws.com/17295429-29c7-4ccc-b449-e8aafe95018a/NGC6919588-006_OBV.jpg" target="_blank" rel="noopener">
+            <img referrerpolicy="no-referrer" src="https://ccg-imaging-ngc-coins-production.s3.amazonaws.com/17295429-29c7-4ccc-b449-e8aafe95018a/NGC6919588-006_OBV.jpg" alt="Coin 3 — Obverse" />
+          </a>
+          <figcaption><b>Obverse</b><span>Front view</span></figcaption>
+        </figure>
+
+        <figure>
+          <a class="img-wrap" href="https://ccg-imaging-ngc-coins-production.s3.amazonaws.com/17295429-29c7-4ccc-b449-e8aafe95018a/NGC6919588-006_REV.jpg" target="_blank" rel="noopener">
+            <img referrerpolicy="no-referrer" src="https://ccg-imaging-ngc-coins-production.s3.amazonaws.com/17295429-29c7-4ccc-b449-e8aafe95018a/NGC6919588-006_REV.jpg" alt="Coin 3 — Reverse" />
+          </a>
+          <figcaption><b>Reverse</b><span>Back view</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="meta">
+        <dl><dt>Weight</dt><dd>15.55 g</dd></dl>
+        <dl><dt>Face Value</dt><dd>5 Units</dd></dl>
+        <dl><dt>Diameter</dt><dd>32 mm</dd></dl>
+        <dl><dt>Minted Qty</dt><dd>25,000</dd></dl>
+        <dl><dt>Year</dt><dd>2024</dd></dl>
+      </section>
+    </article>
+
+  </main>
+</body>
+</html>
